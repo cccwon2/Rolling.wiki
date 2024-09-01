@@ -40,16 +40,14 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
 - **200 OK**:
   - **본문**: 
     ```json
-    [
-      {
-        "id": 1,
-        "url": "https://example.com/background1.jpg"
-      },
-      {
-        "id": 2,
-        "url": "https://example.com/background2.jpg"
-      }
-    ]
+{
+  "imageUrls": [
+    "https://picsum.photos/id/683/3840/2160",
+    "https://picsum.photos/id/24/3840/2160",
+    "https://picsum.photos/id/599/3840/2160",
+    "https://picsum.photos/id/1058/3840/2160"
+  ]
+}
     ```
 
 ### 2. 프로필 이미지 (Profile Images)
@@ -70,16 +68,20 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
 - **200 OK**:
   - **본문**: 
     ```json
-    [
-      {
-        "id": 1,
-        "url": "https://example.com/profile1.jpg"
-      },
-      {
-        "id": 2,
-        "url": "https://example.com/profile2.jpg"
-      }
-    ]
+{
+  "imageUrls": [
+    "https://learn-codeit-kr-static.s3.ap-northeast-2.amazonaws.com/sprint-proj-image/default_avatar.png",
+    "https://picsum.photos/id/522/100/100",
+    "https://picsum.photos/id/547/100/100",
+    "https://picsum.photos/id/268/100/100",
+    "https://picsum.photos/id/1082/100/100",
+    "https://picsum.photos/id/571/100/100",
+    "https://picsum.photos/id/494/100/100",
+    "https://picsum.photos/id/859/100/100",
+    "https://picsum.photos/id/437/100/100",
+    "https://picsum.photos/id/1064/100/100"
+  ]
+}
     ```
 
 ### 3. 메시지 (Messages)
