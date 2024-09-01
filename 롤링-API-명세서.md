@@ -13,8 +13,8 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
 - **호스트**: rolling-api.vercel.app
 - **프로토콜**: HTTPS
 - **기본 경로**: `/`
-- **소비 콘텐츠 타입**: `application/json`
-- **생산 콘텐츠 타입**: `application/json`
+- **consumes 콘텐츠 타입**: `application/json`
+- **produces 콘텐츠 타입**: `application/json`
 
 ### 보안
 
