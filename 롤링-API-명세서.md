@@ -98,7 +98,7 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
   - `Authorization`: Basic <encoded_credentials>
 
 - **경로 파라미터**:
-  - `team`: 팀의 식별자 (예: `0-3`).
+  - `team`: 팀의 식별자 (예: `9-3`).
   - `id`: 메시지의 고유 식별자.
 
 ##### 응답 구조
@@ -108,7 +108,7 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
     ```json
     {
       "id": 32,
-      "team": "0-3",
+      "team": "9-3",
       "recipientId": 2,
       "sender": "김영희",
       "profileImageURL": "https://example.com/profile.jpg",
@@ -131,13 +131,13 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
   - `Authorization`: Basic <encoded_credentials>
 
 - **경로 파라미터**:
-  - `team`: 팀의 식별자 (예: `0-3`).
+  - `team`: 팀의 식별자 (예: `9-3`).
   - `id`: 메시지의 고유 식별자.
 
 - **본문**:
   ```json
   {
-    "team": "0-3",
+    "team": "9-3",
     "recipientId": 2,
     "sender": "김영희",
     "profileImageURL": "https://example.com/profile.jpg",
@@ -154,7 +154,7 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
     ```json
     {
       "id": 32,
-      "team": "0-3",
+      "team": "9-3",
       "recipientId": 2,
       "sender": "김영희",
       "profileImageURL": "https://example.com/profile.jpg",
@@ -177,7 +177,7 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
   - `Authorization`: Basic <encoded_credentials>
 
 - **경로 파라미터**:
-  - `team`: 팀의 식별자 (예: `0-3`).
+  - `team`: 팀의 식별자 (예: `9-3`).
   - `id`: 메시지의 고유 식별자.
 
 - **본문**:
@@ -194,7 +194,7 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
     ```json
     {
       "id": 32,
-      "team": "0-3",
+      "team": "9-3",
       "recipientId": 2,
       "sender": "김영희",
       "profileImageURL": "https://example.com/profile.jpg",
@@ -217,7 +217,7 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
   - `Authorization`: Basic <encoded_credentials>
 
 - **경로 파라미터**:
-  - `team`: 팀의 식별자 (예: `0-3`).
+  - `team`: 팀의 식별자 (예: `9-3`).
   - `id`: 메시지의 고유 식별자.
 
 ##### 응답 구조
@@ -239,7 +239,7 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
   - `Authorization`: Basic <encoded_credentials>
 
 - **경로 파라미터**:
-  - `team`: 팀의 식별자 (예: `0-3`).
+  - `team`: 팀의 식별자 (예: `9-3`).
 
 - **쿼리 파라미터**:
   - `limit`: 페이지당 반환할 수신자 수 (선택적).
@@ -252,8 +252,8 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
     ```json
     {
       "count": 5,
-      "next": "https://rolling-api.vercel.app/0-3/recipients/?limit=3&offset=4",
-      "previous": "https://rolling-api.vercel.app/0-3/recipients/?limit=3&offset=1",
+      "next": "https://rolling-api.vercel.app/9-3/recipients/?limit=3&offset=4",
+      "previous": "https://rolling-api.vercel.app/9-3/recipients/?limit=3&offset=1",
       "results": [
         {
           "id": 2,
@@ -281,7 +281,7 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
   - `Authorization`: Basic <encoded_credentials>
 
 - **경로 파라미터**:
-  - `team`: 팀의 식별자 (예: `0-3`).
+  - `team`: 팀의 식별자 (예: `9-3`).
 
 - **본문**:
   ```json
@@ -321,7 +321,7 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
   - `Authorization`: Basic <encoded_credentials>
 
 - **경로 파라미터**:
-  - `team`: 팀의 식별자 (예: `0-3`).
+  - `team`: 팀의 식별자 (예: `9-3`).
   - `id`: 수신자의 고유 식별자.
 
 ##### 응답 구조
@@ -353,7 +353,7 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
   - `Authorization`: Basic <encoded_credentials>
 
 - **경로 파라미터**:
-  - `team`: 팀의 식별자 (예: `0-3`).
+  - `team`: 팀의 식별자 (예: `9-3`).
   - `id`: 수신자의 고유 식별자.
 
 ##### 응답 구조
@@ -374,7 +374,7 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
   - `Authorization`: Basic <encoded_credentials>
 
 - **경로 파라미터**:
-  - `team`: 팀의 식별자 (예: `0-3`).
+  - `team`: 팀의 식별자 (예: `9-3`).
   - `recipient_id`: 수신자의 고유 식별자.
 
 - **쿼리 파라미터**:
@@ -389,7 +389,7 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
     {
       "count": 3,
       "next": null,
-      "previous": "https://rolling-api.vercel.app/0-3/recipients/2/messages/?limit=3",
+      "previous": "https://rolling-api.vercel.app/9-3/recipients/2/messages/?limit=3",
       "results": [
         {
           "id": 32,
@@ -417,7 +417,7 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
   - `Authorization`: Basic <encoded_credentials>
 
 - **경로 파라미터**:
-  - `team`: 팀의 식별자 (예: `0-3`).
+  - `team`: 팀의 식별자 (예: `9-3`).
   - `recipient_id`: 수신자의 고유 식별자.
 
 - **본문**:
@@ -462,7 +462,7 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
   - `Authorization`: Basic <encoded_credentials>
 
 - **경로 파라미터**:
-  - `team`: 팀의 식별자 (예: `0-3`).
+  - `team`: 팀의 식별자 (예: `9-3`).
   - `recipient_id`: 수신자의 고유 식별자.
 
 - **쿼리 파라미터**:
@@ -477,7 +477,7 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
     {
       "count": 5,
       "next": null,
-      "previous": "https://rolling-api.vercel.app/0-3/recipients/2/reactions/?limit=2&offset=1",
+      "previous": "https://rolling-api.vercel.app/9-3/recipients/2/reactions/?limit=2&offset=1",
       "results": [
         {
           "id": 24,
@@ -501,7 +501,7 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
   - `Authorization`: Basic <encoded_credentials>
 
 - **경로 파라미터**:
-  - `team`: 팀의 식별자 (예: `0-3`).
+  - `team`: 팀의 식별자 (예: `9-3`).
   - `recipient_id`: 수신자의 고유 식별자.
 
 - **본문**:
@@ -545,7 +545,7 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
 
 ```json
 {
-  "team": "0-3",
+  "team": "9-3",
   "recipientId": 2,
   "sender": "김영희",
   "profileImageURL": "https://example.com/profile.jpg",
@@ -579,7 +579,7 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
 
 ```json
 {
-  "team": "0-3",
+  "team": "9-3",
   "name": "홍길동",
   "backgroundColor": "purple",
   "backgroundImageURL": "https://example.com/background.jpg"
