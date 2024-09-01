@@ -399,7 +399,7 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
           "relationship": "가족",
           "content": "열심히 일하세요!",
           "font": "Pretendard",
-          "createdAt": "2023-11-01T08:33:02.124377Z"
+          "createdAt": "2024-09-01T08:33:02.124377Z"
         }
       ]
     }
@@ -571,9 +571,7 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
 - `createdAt`: 수신자가 생성된 시점 (문자열, DateTime 형식, 읽기 전용).
 - `messageCount`: 수신자에게 달린 총 메시지 수 (정수, 읽기 전용).
 - `reactionCount`: 수신자에게 달린 총 리액션 수 (정수, 읽기 전용).
--
-
- `topReactions`: 수신자에게 달린 상위 리액션 목록 (문자열 배열, 읽기 전용).
+- `topReactions`: 수신자에게 달린 상위 리액션 목록 (문자열 배열, 읽기 전용).
 
 #### 예시
 
