@@ -39,8 +39,7 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
 
 - **200 OK**:
   - **본문**: 
-    ```json
-{
+    ```json  {
   "imageUrls": [
     "https://picsum.photos/id/683/3840/2160",
     "https://picsum.photos/id/24/3840/2160",
@@ -67,8 +66,7 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
 
 - **200 OK**:
   - **본문**: 
-    ```json
-{
+    ```json  {
   "imageUrls": [
     "https://learn-codeit-kr-static.s3.ap-northeast-2.amazonaws.com/sprint-proj-image/default_avatar.png",
     "https://picsum.photos/id/522/100/100",
