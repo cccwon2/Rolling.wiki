@@ -39,14 +39,15 @@ Rolling API는 웹 상에서 롤링 페이퍼 서비스를 제공하는 플랫�
 
 - **200 OK**:
   - **본문**: 
-    ```json  {
-  "imageUrls": [
-    "https://picsum.photos/id/683/3840/2160",
-    "https://picsum.photos/id/24/3840/2160",
-    "https://picsum.photos/id/599/3840/2160",
-    "https://picsum.photos/id/1058/3840/2160"
-  ]
-}
+    ```json  
+      {
+        "imageUrls": [
+          "https://picsum.photos/id/683/3840/2160",
+          "https://picsum.photos/id/24/3840/2160",
+          "https://picsum.photos/id/599/3840/2160",
+          "https://picsum.photos/id/1058/3840/2160"
+        ]
+      }
     ```
 
 ### 2. 프로필 이미지 (Profile Images)
